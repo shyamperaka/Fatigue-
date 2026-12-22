@@ -1,0 +1,59 @@
+{
+  "ANN": {
+    "n_windows": 2754,
+    "tn": 1212,
+    "fp": 120,
+    "fn": 523,
+    "tp": 899,
+    "accuracy_pct": 76.65214233841685,
+    "balanced_accuracy_pct": 77.10590337172616,
+    "precision_pct": 88.22374877330716,
+    "recall_pct": 63.22081575246132,
+    "specificity_pct": 90.990990990991,
+    "f1": 0.7365833674723474,
+    "mcc": 0.5611241499745925,
+    "auc": 0.8216755785321186,
+    "accuracy_driver_bootstrap_95CI_pct": [
+      68.9964304676914,
+      84.09704461608943
+    ]
+  },
+  "ANN_XGBoost_Hybrid": {
+    "n_windows": 2754,
+    "tn": 1236,
+    "fp": 96,
+    "fn": 446,
+    "tp": 976,
+    "accuracy_pct": 80.31953522149601,
+    "balanced_accuracy_pct": 80.71425856235983,
+    "precision_pct": 91.04477611940298,
+    "recall_pct": 68.63572433192687,
+    "specificity_pct": 92.7927927927928,
+    "f1": 0.7826784282277466,
+    "mcc": 0.6295954109608597,
+    "auc": 0.8464865181637333,
+    "accuracy_driver_bootstrap_95CI_pct": [
+      73.35395134071369,
+      86.78380353547888
+    ]
+  },
+  "XGBoost": {
+    "n_windows": 2754,
+    "tn": 1251,
+    "fp": 81,
+    "fn": 479,
+    "tp": 943,
+    "accuracy_pct": 79.66594045025418,
+    "balanced_accuracy_pct": 80.11698407268028,
+    "precision_pct": 92.08984375,
+    "recall_pct": 66.31504922644163,
+    "specificity_pct": 93.91891891891892,
+    "f1": 0.7710547833197057,
+    "mcc": 0.6228311939119153,
+    "auc": 0.8472702660466374,
+    "accuracy_driver_bootstrap_95CI_pct": [
+      72.15188753616955,
+      86.56315838698879
+    ]
+  }
+}

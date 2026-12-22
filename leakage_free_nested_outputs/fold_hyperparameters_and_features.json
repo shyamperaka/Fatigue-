@@ -1,0 +1,5747 @@
+[
+  {
+    "outer_fold": 1,
+    "held_out_subject": "A",
+    "n_train_windows": 2605,
+    "n_test_windows": 149,
+    "candidate_features": [
+      "temp_mean",
+      "eda_mean",
+      "hr_rms",
+      "eda_rms",
+      "acc_mean",
+      "temp_range",
+      "acc_energy",
+      "hr_max",
+      "eda_scr_ratio",
+      "eda_peak_count",
+      "hr_range",
+      "hr_min",
+      "eda_skew",
+      "eda_peak_amp",
+      "eda_std"
+    ],
+    "ann_best_params": {
+      "clf__activation": "relu",
+      "clf__alpha": 1.0,
+      "clf__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "ann_oof_fold_tuning": [
+      {
+        "held_out_subject": "B",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "C",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "D",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "E",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "F",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "G",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "H",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "I",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "J",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "K",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "L",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "M",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "N",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "O",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "P",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "Q",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "R",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "S",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      }
+    ],
+    "hybrid_xgb_best_params": {
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 5.0
+    },
+    "hybrid_xgb_search": [
+      {
+        "candidate_index": 0,
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 10,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.8283404933109727,
+        "fold_accuracies": [
+          0.8824593128390597,
+          0.7377938517179023,
+          0.8459915611814346,
+          0.9113924050632911,
+          0.764065335753176
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 3,
+          "learning_rate": 0.05,
+          "min_child_weight": 10,
+          "subsample": 0.6,
+          "colsample_bytree": 1.0,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.7967512627049945,
+        "fold_accuracies": [
+          0.8589511754068716,
+          0.6889692585895117,
+          0.8459915611814346,
+          0.8312236286919831,
+          0.7586206896551724
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 15,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 1.0,
+          "reg_lambda": 10.0
+        },
+        "mean_inner_accuracy": 0.8238931024637106,
+        "fold_accuracies": [
+          0.8860759493670886,
+          0.7233273056057866,
+          0.8459915611814346,
+          0.8818565400843882,
+          0.7822141560798548
+        ]
+      }
+    ],
+    "standalone_xgb_best_params": {
+      "n_estimators": 300,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 15,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 1.0,
+      "reg_lambda": 10.0
+    }
+  },
+  {
+    "outer_fold": 2,
+    "held_out_subject": "B",
+    "n_train_windows": 2596,
+    "n_test_windows": 158,
+    "candidate_features": [
+      "temp_mean",
+      "eda_mean",
+      "hr_rms",
+      "eda_rms",
+      "acc_mean",
+      "temp_range",
+      "acc_energy",
+      "hr_max",
+      "eda_scr_ratio",
+      "eda_peak_count",
+      "hr_range",
+      "hr_min",
+      "eda_skew",
+      "eda_peak_amp",
+      "eda_std"
+    ],
+    "ann_best_params": {
+      "clf__activation": "relu",
+      "clf__alpha": 1.0,
+      "clf__hidden_layer_sizes": [
+        16,
+        8
+      ]
+    },
+    "ann_oof_fold_tuning": [
+      {
+        "held_out_subject": "A",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "C",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "D",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "E",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "F",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "G",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "H",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "I",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "J",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "K",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "L",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "M",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "N",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "O",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "P",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "Q",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "R",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "S",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      }
+    ],
+    "hybrid_xgb_best_params": {
+      "n_estimators": 300,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 15,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 1.0,
+      "reg_lambda": 10.0
+    },
+    "hybrid_xgb_search": [
+      {
+        "candidate_index": 0,
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 10,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.79669876261056,
+        "fold_accuracies": [
+          0.8824593128390597,
+          0.6666666666666666,
+          0.8417721518987342,
+          0.8039927404718693,
+          0.7886029411764706
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 3,
+          "learning_rate": 0.05,
+          "min_child_weight": 10,
+          "subsample": 0.6,
+          "colsample_bytree": 1.0,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.7922715211656121,
+        "fold_accuracies": [
+          0.8716094032549728,
+          0.6729957805907173,
+          0.8354430379746836,
+          0.8239564428312159,
+          0.7573529411764706
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 15,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 1.0,
+          "reg_lambda": 10.0
+        },
+        "mean_inner_accuracy": 0.8016645632844789,
+        "fold_accuracies": [
+          0.8842676311030742,
+          0.70042194092827,
+          0.8438818565400844,
+          0.8021778584392014,
+          0.7775735294117647
+        ]
+      }
+    ],
+    "standalone_xgb_best_params": {
+      "n_estimators": 300,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 15,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 1.0,
+      "reg_lambda": 10.0
+    }
+  },
+  {
+    "outer_fold": 3,
+    "held_out_subject": "C",
+    "n_train_windows": 2675,
+    "n_test_windows": 79,
+    "candidate_features": [
+      "temp_mean",
+      "eda_mean",
+      "hr_rms",
+      "eda_rms",
+      "acc_mean",
+      "temp_range",
+      "acc_energy",
+      "hr_max",
+      "eda_scr_ratio",
+      "eda_peak_count",
+      "hr_range",
+      "hr_min",
+      "eda_skew",
+      "eda_peak_amp",
+      "eda_std"
+    ],
+    "ann_best_params": {
+      "clf__activation": "relu",
+      "clf__alpha": 0.01,
+      "clf__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "ann_oof_fold_tuning": [
+      {
+        "held_out_subject": "A",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "B",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "D",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "E",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "F",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "G",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "H",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "I",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "J",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "K",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "L",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "M",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "N",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "O",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "P",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "Q",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "R",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "S",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      }
+    ],
+    "hybrid_xgb_best_params": {
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 5.0
+    },
+    "hybrid_xgb_search": [
+      {
+        "candidate_index": 0,
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 10,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.8301444616249238,
+        "fold_accuracies": [
+          0.8354430379746836,
+          0.7576853526220615,
+          0.8459915611814346,
+          0.9177215189873418,
+          0.7938808373590982
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 3,
+          "learning_rate": 0.05,
+          "min_child_weight": 10,
+          "subsample": 0.6,
+          "colsample_bytree": 1.0,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.7985315057962279,
+        "fold_accuracies": [
+          0.8318264014466547,
+          0.7106690777576854,
+          0.8354430379746836,
+          0.8417721518987342,
+          0.7729468599033816
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 15,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 1.0,
+          "reg_lambda": 10.0
+        },
+        "mean_inner_accuracy": 0.8290647121687298,
+        "fold_accuracies": [
+          0.8481012658227848,
+          0.7504520795660036,
+          0.8438818565400844,
+          0.8945147679324894,
+          0.8083735909822867
+        ]
+      }
+    ],
+    "standalone_xgb_best_params": {
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 5.0
+    }
+  },
+  {
+    "outer_fold": 4,
+    "held_out_subject": "D",
+    "n_train_windows": 2596,
+    "n_test_windows": 158,
+    "candidate_features": [
+      "temp_mean",
+      "eda_mean",
+      "hr_rms",
+      "eda_rms",
+      "acc_mean",
+      "temp_range",
+      "acc_energy",
+      "hr_max",
+      "eda_scr_ratio",
+      "eda_peak_count",
+      "hr_range",
+      "hr_min",
+      "eda_skew",
+      "eda_peak_amp",
+      "eda_std"
+    ],
+    "ann_best_params": {
+      "clf__activation": "relu",
+      "clf__alpha": 1.0,
+      "clf__hidden_layer_sizes": [
+        16,
+        8
+      ]
+    },
+    "ann_oof_fold_tuning": [
+      {
+        "held_out_subject": "A",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "B",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "C",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "E",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "F",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "G",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "H",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "I",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "J",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "K",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "L",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "M",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "N",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "O",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "P",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "Q",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "R",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "S",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      }
+    ],
+    "hybrid_xgb_best_params": {
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 5.0
+    },
+    "hybrid_xgb_search": [
+      {
+        "candidate_index": 0,
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 10,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.7939298090528913,
+        "fold_accuracies": [
+          0.8824593128390597,
+          0.6371308016877637,
+          0.8776371308016878,
+          0.8003629764065335,
+          0.7720588235294118
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 3,
+          "learning_rate": 0.05,
+          "min_child_weight": 10,
+          "subsample": 0.6,
+          "colsample_bytree": 1.0,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.7844262880897265,
+        "fold_accuracies": [
+          0.8553345388788427,
+          0.6413502109704642,
+          0.8755274261603375,
+          0.8348457350272233,
+          0.7150735294117647
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 15,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 1.0,
+          "reg_lambda": 10.0
+        },
+        "mean_inner_accuracy": 0.7918603863241177,
+        "fold_accuracies": [
+          0.8824593128390597,
+          0.6265822784810127,
+          0.879746835443038,
+          0.8058076225045372,
+          0.7647058823529411
+        ]
+      }
+    ],
+    "standalone_xgb_best_params": {
+      "n_estimators": 300,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 15,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 1.0,
+      "reg_lambda": 10.0
+    }
+  },
+  {
+    "outer_fold": 5,
+    "held_out_subject": "E",
+    "n_train_windows": 2596,
+    "n_test_windows": 158,
+    "candidate_features": [
+      "temp_mean",
+      "eda_mean",
+      "hr_rms",
+      "eda_rms",
+      "acc_mean",
+      "temp_range",
+      "acc_energy",
+      "hr_max",
+      "eda_scr_ratio",
+      "eda_peak_count",
+      "hr_range",
+      "hr_min",
+      "eda_skew",
+      "eda_peak_amp",
+      "eda_std"
+    ],
+    "ann_best_params": {
+      "clf__activation": "relu",
+      "clf__alpha": 0.1,
+      "clf__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "ann_oof_fold_tuning": [
+      {
+        "held_out_subject": "A",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "B",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "C",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "D",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "F",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "G",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "H",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "I",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "J",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "K",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "L",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "M",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "N",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "O",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "P",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "Q",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "R",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "S",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      }
+    ],
+    "hybrid_xgb_best_params": {
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 5.0
+    },
+    "hybrid_xgb_search": [
+      {
+        "candidate_index": 0,
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 10,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.8081645724866252,
+        "fold_accuracies": [
+          0.8245931283905967,
+          0.7257383966244726,
+          0.879746835443038,
+          0.822141560798548,
+          0.7886029411764706
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 3,
+          "learning_rate": 0.05,
+          "min_child_weight": 10,
+          "subsample": 0.6,
+          "colsample_bytree": 1.0,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.7740937627434442,
+        "fold_accuracies": [
+          0.7305605786618445,
+          0.6814345991561181,
+          0.8734177215189873,
+          0.8185117967332124,
+          0.7665441176470589
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 15,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 1.0,
+          "reg_lambda": 10.0
+        },
+        "mean_inner_accuracy": 0.790575574862259,
+        "fold_accuracies": [
+          0.7540687160940326,
+          0.7046413502109705,
+          0.879746835443038,
+          0.822141560798548,
+          0.7922794117647058
+        ]
+      }
+    ],
+    "standalone_xgb_best_params": {
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 5.0
+    }
+  },
+  {
+    "outer_fold": 6,
+    "held_out_subject": "F",
+    "n_train_windows": 2675,
+    "n_test_windows": 79,
+    "candidate_features": [
+      "temp_mean",
+      "eda_mean",
+      "hr_rms",
+      "eda_rms",
+      "acc_mean",
+      "temp_range",
+      "acc_energy",
+      "hr_max",
+      "eda_scr_ratio",
+      "eda_peak_count",
+      "hr_range",
+      "hr_min",
+      "eda_skew",
+      "eda_peak_amp",
+      "eda_std"
+    ],
+    "ann_best_params": {
+      "clf__activation": "relu",
+      "clf__alpha": 0.1,
+      "clf__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "ann_oof_fold_tuning": [
+      {
+        "held_out_subject": "A",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "B",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "C",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "D",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "E",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "G",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "H",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "I",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "J",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "K",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "L",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "M",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "N",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "O",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "P",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "Q",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "R",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "S",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      }
+    ],
+    "hybrid_xgb_best_params": {
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 5.0
+    },
+    "hybrid_xgb_search": [
+      {
+        "candidate_index": 0,
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 10,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.819470142365024,
+        "fold_accuracies": [
+          0.8264014466546112,
+          0.7468354430379747,
+          0.8459915611814346,
+          0.8987341772151899,
+          0.7793880837359098
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 3,
+          "learning_rate": 0.05,
+          "min_child_weight": 10,
+          "subsample": 0.6,
+          "colsample_bytree": 1.0,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.7899031195674013,
+        "fold_accuracies": [
+          0.8028933092224232,
+          0.7142857142857143,
+          0.8396624472573839,
+          0.8438818565400844,
+          0.748792270531401
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 15,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 1.0,
+          "reg_lambda": 10.0
+        },
+        "mean_inner_accuracy": 0.8139039582077556,
+        "fold_accuracies": [
+          0.8354430379746836,
+          0.7432188065099458,
+          0.8459915611814346,
+          0.8670886075949367,
+          0.7777777777777778
+        ]
+      }
+    ],
+    "standalone_xgb_best_params": {
+      "n_estimators": 300,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 15,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 1.0,
+      "reg_lambda": 10.0
+    }
+  },
+  {
+    "outer_fold": 7,
+    "held_out_subject": "G",
+    "n_train_windows": 2596,
+    "n_test_windows": 158,
+    "candidate_features": [
+      "temp_mean",
+      "eda_mean",
+      "hr_rms",
+      "eda_rms",
+      "acc_mean",
+      "temp_range",
+      "acc_energy",
+      "hr_max",
+      "eda_scr_ratio",
+      "eda_peak_count",
+      "hr_range",
+      "hr_min",
+      "eda_skew",
+      "eda_peak_amp",
+      "eda_std"
+    ],
+    "ann_best_params": {
+      "clf__activation": "tanh",
+      "clf__alpha": 0.01,
+      "clf__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "ann_oof_fold_tuning": [
+      {
+        "held_out_subject": "A",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "B",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "C",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "D",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "E",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "F",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "H",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "I",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "J",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "K",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "L",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "M",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "N",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "O",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "P",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "Q",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "R",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "S",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      }
+    ],
+    "hybrid_xgb_best_params": {
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 5.0
+    },
+    "hybrid_xgb_search": [
+      {
+        "candidate_index": 0,
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 10,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.781268512482068,
+        "fold_accuracies": [
+          0.7305605786618445,
+          0.7067510548523207,
+          0.8818565400843882,
+          0.7967332123411979,
+          0.7904411764705882
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 3,
+          "learning_rate": 0.05,
+          "min_child_weight": 10,
+          "subsample": 0.6,
+          "colsample_bytree": 1.0,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.7569786655961289,
+        "fold_accuracies": [
+          0.6546112115732369,
+          0.6772151898734177,
+          0.8755274261603375,
+          0.8312159709618875,
+          0.7463235294117647
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 15,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 1.0,
+          "reg_lambda": 10.0
+        },
+        "mean_inner_accuracy": 0.7662261959620854,
+        "fold_accuracies": [
+          0.6690777576853526,
+          0.6983122362869199,
+          0.8839662447257384,
+          0.8003629764065335,
+          0.7794117647058824
+        ]
+      }
+    ],
+    "standalone_xgb_best_params": {
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 5.0
+    }
+  },
+  {
+    "outer_fold": 8,
+    "held_out_subject": "H",
+    "n_train_windows": 2596,
+    "n_test_windows": 158,
+    "candidate_features": [
+      "temp_mean",
+      "eda_mean",
+      "hr_rms",
+      "eda_rms",
+      "acc_mean",
+      "temp_range",
+      "acc_energy",
+      "hr_max",
+      "eda_scr_ratio",
+      "eda_peak_count",
+      "hr_range",
+      "hr_min",
+      "eda_skew",
+      "eda_peak_amp",
+      "eda_std"
+    ],
+    "ann_best_params": {
+      "clf__activation": "relu",
+      "clf__alpha": 0.1,
+      "clf__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "ann_oof_fold_tuning": [
+      {
+        "held_out_subject": "A",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "B",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "C",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "D",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "E",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "F",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "G",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "I",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "J",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "K",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "L",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "M",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "N",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "O",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "P",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "Q",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "R",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "S",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      }
+    ],
+    "hybrid_xgb_best_params": {
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 5.0
+    },
+    "hybrid_xgb_search": [
+      {
+        "candidate_index": 0,
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 10,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.7579288137410309,
+        "fold_accuracies": [
+          0.6582278481012658,
+          0.7046413502109705,
+          0.8818565400843882,
+          0.79491833030853,
+          0.75
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 3,
+          "learning_rate": 0.05,
+          "min_child_weight": 10,
+          "subsample": 0.6,
+          "colsample_bytree": 1.0,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.7517259506090566,
+        "fold_accuracies": [
+          0.6654611211573237,
+          0.6962025316455697,
+          0.8818565400843882,
+          0.8257713248638838,
+          0.6893382352941176
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 15,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 1.0,
+          "reg_lambda": 10.0
+        },
+        "mean_inner_accuracy": 0.7563938579406125,
+        "fold_accuracies": [
+          0.6528028933092225,
+          0.7025316455696202,
+          0.8818565400843882,
+          0.8058076225045372,
+          0.7389705882352942
+        ]
+      }
+    ],
+    "standalone_xgb_best_params": {
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 5.0
+    }
+  },
+  {
+    "outer_fold": 9,
+    "held_out_subject": "I",
+    "n_train_windows": 2596,
+    "n_test_windows": 158,
+    "candidate_features": [
+      "temp_mean",
+      "eda_mean",
+      "hr_rms",
+      "eda_rms",
+      "acc_mean",
+      "temp_range",
+      "acc_energy",
+      "hr_max",
+      "eda_scr_ratio",
+      "eda_peak_count",
+      "hr_range",
+      "hr_min",
+      "eda_skew",
+      "eda_peak_amp",
+      "eda_std"
+    ],
+    "ann_best_params": {
+      "clf__activation": "relu",
+      "clf__alpha": 0.1,
+      "clf__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "ann_oof_fold_tuning": [
+      {
+        "held_out_subject": "A",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "B",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "C",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "D",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "E",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "F",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "G",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "H",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "J",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "K",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "L",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "M",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "N",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "O",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "P",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "Q",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "R",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "S",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      }
+    ],
+    "hybrid_xgb_best_params": {
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 5.0
+    },
+    "hybrid_xgb_search": [
+      {
+        "candidate_index": 0,
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 10,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.7518700084389474,
+        "fold_accuracies": [
+          0.6600361663652803,
+          0.70042194092827,
+          0.8776371308016878,
+          0.7767695099818511,
+          0.7444852941176471
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 3,
+          "learning_rate": 0.05,
+          "min_child_weight": 10,
+          "subsample": 0.6,
+          "colsample_bytree": 1.0,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.7404889918360233,
+        "fold_accuracies": [
+          0.6528028933092225,
+          0.6814345991561181,
+          0.869198312236287,
+          0.7912885662431942,
+          0.7077205882352942
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 15,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 1.0,
+          "reg_lambda": 10.0
+        },
+        "mean_inner_accuracy": 0.7504246665814664,
+        "fold_accuracies": [
+          0.6636528028933092,
+          0.6962025316455697,
+          0.869198312236287,
+          0.778584392014519,
+          0.7444852941176471
+        ]
+      }
+    ],
+    "standalone_xgb_best_params": {
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 5.0
+    }
+  },
+  {
+    "outer_fold": 10,
+    "held_out_subject": "J",
+    "n_train_windows": 2596,
+    "n_test_windows": 158,
+    "candidate_features": [
+      "temp_mean",
+      "eda_mean",
+      "hr_rms",
+      "eda_rms",
+      "acc_mean",
+      "temp_range",
+      "acc_energy",
+      "hr_max",
+      "eda_scr_ratio",
+      "eda_peak_count",
+      "hr_range",
+      "hr_min",
+      "eda_skew",
+      "eda_peak_amp",
+      "eda_std"
+    ],
+    "ann_best_params": {
+      "clf__activation": "relu",
+      "clf__alpha": 0.0001,
+      "clf__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "ann_oof_fold_tuning": [
+      {
+        "held_out_subject": "A",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "B",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "C",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "D",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "E",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "F",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "G",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "H",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "I",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "K",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "L",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "M",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "N",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "O",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "P",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "Q",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "R",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "S",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      }
+    ],
+    "hybrid_xgb_best_params": {
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 5.0
+    },
+    "hybrid_xgb_search": [
+      {
+        "candidate_index": 0,
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 10,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.7625258066308607,
+        "fold_accuracies": [
+          0.6365280289330922,
+          0.70042194092827,
+          0.959915611814346,
+          0.7749546279491834,
+          0.7408088235294118
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 3,
+          "learning_rate": 0.05,
+          "min_child_weight": 10,
+          "subsample": 0.6,
+          "colsample_bytree": 1.0,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.7529180922753902,
+        "fold_accuracies": [
+          0.6672694394213382,
+          0.6814345991561181,
+          0.9514767932489452,
+          0.7658802177858439,
+          0.6985294117647058
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 15,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 1.0,
+          "reg_lambda": 10.0
+        },
+        "mean_inner_accuracy": 0.7543612349486188,
+        "fold_accuracies": [
+          0.6329113924050633,
+          0.6962025316455697,
+          0.9451476793248945,
+          0.7622504537205081,
+          0.7352941176470589
+        ]
+      }
+    ],
+    "standalone_xgb_best_params": {
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 5.0
+    }
+  },
+  {
+    "outer_fold": 11,
+    "held_out_subject": "K",
+    "n_train_windows": 2596,
+    "n_test_windows": 158,
+    "candidate_features": [
+      "temp_mean",
+      "eda_mean",
+      "hr_rms",
+      "eda_rms",
+      "acc_mean",
+      "temp_range",
+      "acc_energy",
+      "hr_max",
+      "eda_scr_ratio",
+      "eda_peak_count",
+      "hr_range",
+      "hr_min",
+      "eda_skew",
+      "eda_peak_amp",
+      "eda_std"
+    ],
+    "ann_best_params": {
+      "clf__activation": "relu",
+      "clf__alpha": 0.1,
+      "clf__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "ann_oof_fold_tuning": [
+      {
+        "held_out_subject": "A",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "B",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "C",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "D",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "E",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "F",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "G",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "H",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "I",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "J",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "L",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "M",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "N",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "O",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "P",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "Q",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "R",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "S",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      }
+    ],
+    "hybrid_xgb_best_params": {
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 5.0
+    },
+    "hybrid_xgb_search": [
+      {
+        "candidate_index": 0,
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 10,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.8000713902345151,
+        "fold_accuracies": [
+          0.6925858951175407,
+          0.810126582278481,
+          0.959915611814346,
+          0.7822141560798548,
+          0.7555147058823529
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 3,
+          "learning_rate": 0.05,
+          "min_child_weight": 10,
+          "subsample": 0.6,
+          "colsample_bytree": 1.0,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.7917307965364924,
+        "fold_accuracies": [
+          0.6853526220614828,
+          0.8016877637130801,
+          0.9451476793248945,
+          0.8003629764065335,
+          0.7261029411764706
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 15,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 1.0,
+          "reg_lambda": 10.0
+        },
+        "mean_inner_accuracy": 0.7973322016784844,
+        "fold_accuracies": [
+          0.6835443037974683,
+          0.8080168776371308,
+          0.9556962025316456,
+          0.79491833030853,
+          0.7444852941176471
+        ]
+      }
+    ],
+    "standalone_xgb_best_params": {
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 5.0
+    }
+  },
+  {
+    "outer_fold": 12,
+    "held_out_subject": "L",
+    "n_train_windows": 2675,
+    "n_test_windows": 79,
+    "candidate_features": [
+      "temp_mean",
+      "eda_mean",
+      "hr_rms",
+      "eda_rms",
+      "acc_mean",
+      "temp_range",
+      "acc_energy",
+      "hr_max",
+      "eda_scr_ratio",
+      "eda_peak_count",
+      "hr_range",
+      "hr_min",
+      "eda_skew",
+      "eda_peak_amp",
+      "eda_std"
+    ],
+    "ann_best_params": {
+      "clf__activation": "relu",
+      "clf__alpha": 0.1,
+      "clf__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "ann_oof_fold_tuning": [
+      {
+        "held_out_subject": "A",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "B",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "C",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "D",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "E",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "F",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "G",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "H",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "I",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "J",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "K",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "M",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "N",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "O",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "P",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "Q",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "R",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "S",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      }
+    ],
+    "hybrid_xgb_best_params": {
+      "n_estimators": 300,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 15,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 1.0,
+      "reg_lambda": 10.0
+    },
+    "hybrid_xgb_search": [
+      {
+        "candidate_index": 0,
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 10,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.8213026297781388,
+        "fold_accuracies": [
+          0.8716094032549728,
+          0.7396021699819169,
+          0.8459915611814346,
+          0.8586497890295358,
+          0.7906602254428341
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 3,
+          "learning_rate": 0.05,
+          "min_child_weight": 10,
+          "subsample": 0.6,
+          "colsample_bytree": 1.0,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.8012783441512115,
+        "fold_accuracies": [
+          0.8444846292947559,
+          0.7215189873417721,
+          0.8396624472573839,
+          0.8438818565400844,
+          0.7568438003220612
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 15,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 1.0,
+          "reg_lambda": 10.0
+        },
+        "mean_inner_accuracy": 0.8242579634434339,
+        "fold_accuracies": [
+          0.8824593128390597,
+          0.7323688969258589,
+          0.8459915611814346,
+          0.8649789029535865,
+          0.7954911433172303
+        ]
+      }
+    ],
+    "standalone_xgb_best_params": {
+      "n_estimators": 300,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 15,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 1.0,
+      "reg_lambda": 10.0
+    }
+  },
+  {
+    "outer_fold": 13,
+    "held_out_subject": "M",
+    "n_train_windows": 2596,
+    "n_test_windows": 158,
+    "candidate_features": [
+      "temp_mean",
+      "eda_mean",
+      "hr_rms",
+      "eda_rms",
+      "acc_mean",
+      "temp_range",
+      "acc_energy",
+      "hr_max",
+      "eda_scr_ratio",
+      "eda_peak_count",
+      "hr_range",
+      "hr_min",
+      "eda_skew",
+      "eda_peak_amp",
+      "eda_std"
+    ],
+    "ann_best_params": {
+      "clf__activation": "relu",
+      "clf__alpha": 0.01,
+      "clf__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "ann_oof_fold_tuning": [
+      {
+        "held_out_subject": "A",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "B",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "C",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "D",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "E",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "F",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "G",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "H",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "I",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "J",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "K",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "L",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "N",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "O",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "P",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "Q",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "R",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "S",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      }
+    ],
+    "hybrid_xgb_best_params": {
+      "n_estimators": 300,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 15,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 1.0,
+      "reg_lambda": 10.0
+    },
+    "hybrid_xgb_search": [
+      {
+        "candidate_index": 0,
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 10,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.7830105869566463,
+        "fold_accuracies": [
+          0.6166365280289331,
+          0.8080168776371308,
+          0.9620253164556962,
+          0.79491833030853,
+          0.7334558823529411
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 3,
+          "learning_rate": 0.05,
+          "min_child_weight": 10,
+          "subsample": 0.6,
+          "colsample_bytree": 1.0,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.77041599629353,
+        "fold_accuracies": [
+          0.6311030741410488,
+          0.7742616033755274,
+          0.9388185654008439,
+          0.8148820326678766,
+          0.6930147058823529
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 15,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 1.0,
+          "reg_lambda": 10.0
+        },
+        "mean_inner_accuracy": 0.7862197228474426,
+        "fold_accuracies": [
+          0.6274864376130199,
+          0.8016877637130801,
+          0.9535864978902954,
+          0.8148820326678766,
+          0.7334558823529411
+        ]
+      }
+    ],
+    "standalone_xgb_best_params": {
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 5.0
+    }
+  },
+  {
+    "outer_fold": 14,
+    "held_out_subject": "N",
+    "n_train_windows": 2598,
+    "n_test_windows": 156,
+    "candidate_features": [
+      "temp_mean",
+      "eda_mean",
+      "hr_rms",
+      "eda_rms",
+      "acc_mean",
+      "temp_range",
+      "acc_energy",
+      "hr_max",
+      "eda_scr_ratio",
+      "eda_peak_count",
+      "hr_range",
+      "hr_min",
+      "eda_skew",
+      "eda_peak_amp",
+      "eda_std"
+    ],
+    "ann_best_params": {
+      "clf__activation": "relu",
+      "clf__alpha": 0.01,
+      "clf__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "ann_oof_fold_tuning": [
+      {
+        "held_out_subject": "A",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "B",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "C",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "D",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "E",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "F",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "G",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "H",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "I",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "J",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "K",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "L",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "M",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "O",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "P",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "Q",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "R",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "S",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      }
+    ],
+    "hybrid_xgb_best_params": {
+      "n_estimators": 300,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 15,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 1.0,
+      "reg_lambda": 10.0
+    },
+    "hybrid_xgb_search": [
+      {
+        "candidate_index": 0,
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 10,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.8099566092259689,
+        "fold_accuracies": [
+          0.8806509945750453,
+          0.6564195298372514,
+          0.8396624472573839,
+          0.8734177215189873,
+          0.7996323529411765
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 3,
+          "learning_rate": 0.05,
+          "min_child_weight": 10,
+          "subsample": 0.6,
+          "colsample_bytree": 1.0,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.7825078449101159,
+        "fold_accuracies": [
+          0.8390596745027125,
+          0.6781193490054249,
+          0.8291139240506329,
+          0.8291139240506329,
+          0.7371323529411765
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 15,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 1.0,
+          "reg_lambda": 10.0
+        },
+        "mean_inner_accuracy": 0.8105837588199837,
+        "fold_accuracies": [
+          0.891500904159132,
+          0.6618444846292948,
+          0.8291139240506329,
+          0.8818565400843882,
+          0.7886029411764706
+        ]
+      }
+    ],
+    "standalone_xgb_best_params": {
+      "n_estimators": 300,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 15,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 1.0,
+      "reg_lambda": 10.0
+    }
+  },
+  {
+    "outer_fold": 15,
+    "held_out_subject": "O",
+    "n_train_windows": 2596,
+    "n_test_windows": 158,
+    "candidate_features": [
+      "temp_mean",
+      "eda_mean",
+      "hr_rms",
+      "eda_rms",
+      "acc_mean",
+      "temp_range",
+      "acc_energy",
+      "hr_max",
+      "eda_scr_ratio",
+      "eda_peak_count",
+      "hr_range",
+      "hr_min",
+      "eda_skew",
+      "eda_peak_amp",
+      "eda_std"
+    ],
+    "ann_best_params": {
+      "clf__activation": "relu",
+      "clf__alpha": 1.0,
+      "clf__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "ann_oof_fold_tuning": [
+      {
+        "held_out_subject": "A",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "B",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "C",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "D",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "E",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "F",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "G",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "H",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "I",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "J",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "K",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "L",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "M",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "N",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "P",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "Q",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "R",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "S",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      }
+    ],
+    "hybrid_xgb_best_params": {
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 5.0
+    },
+    "hybrid_xgb_search": [
+      {
+        "candidate_index": 0,
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 10,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.8323392529839246,
+        "fold_accuracies": [
+          0.7215189873417721,
+          0.8248945147679325,
+          0.9620253164556962,
+          0.8039927404718693,
+          0.8492647058823529
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 3,
+          "learning_rate": 0.05,
+          "min_child_weight": 10,
+          "subsample": 0.6,
+          "colsample_bytree": 1.0,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.7995780876273411,
+        "fold_accuracies": [
+          0.701627486437613,
+          0.8016877637130801,
+          0.959915611814346,
+          0.73502722323049,
+          0.7996323529411765
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 15,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 1.0,
+          "reg_lambda": 10.0
+        },
+        "mean_inner_accuracy": 0.8308342142136093,
+        "fold_accuracies": [
+          0.7070524412296564,
+          0.8227848101265823,
+          0.9620253164556962,
+          0.8148820326678766,
+          0.8474264705882353
+        ]
+      }
+    ],
+    "standalone_xgb_best_params": {
+      "n_estimators": 300,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 15,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 1.0,
+      "reg_lambda": 10.0
+    }
+  },
+  {
+    "outer_fold": 16,
+    "held_out_subject": "P",
+    "n_train_windows": 2596,
+    "n_test_windows": 158,
+    "candidate_features": [
+      "temp_mean",
+      "eda_mean",
+      "hr_rms",
+      "eda_rms",
+      "acc_mean",
+      "temp_range",
+      "acc_energy",
+      "hr_max",
+      "eda_scr_ratio",
+      "eda_peak_count",
+      "hr_range",
+      "hr_min",
+      "eda_skew",
+      "eda_peak_amp",
+      "eda_std"
+    ],
+    "ann_best_params": {
+      "clf__activation": "relu",
+      "clf__alpha": 1.0,
+      "clf__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "ann_oof_fold_tuning": [
+      {
+        "held_out_subject": "A",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "B",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "C",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "D",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "E",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "F",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "G",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "H",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "I",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "J",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "K",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "L",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "M",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "N",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "O",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "Q",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "R",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "S",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      }
+    ],
+    "hybrid_xgb_best_params": {
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 5.0
+    },
+    "hybrid_xgb_search": [
+      {
+        "candidate_index": 0,
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 10,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.8094042753332351,
+        "fold_accuracies": [
+          0.6455696202531646,
+          0.8185654008438819,
+          0.9641350210970464,
+          0.7713248638838476,
+          0.8474264705882353
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 3,
+          "learning_rate": 0.05,
+          "min_child_weight": 10,
+          "subsample": 0.6,
+          "colsample_bytree": 1.0,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.7886610329422034,
+        "fold_accuracies": [
+          0.6708860759493671,
+          0.7848101265822784,
+          0.9367088607594937,
+          0.7586206896551724,
+          0.7922794117647058
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 15,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 1.0,
+          "reg_lambda": 10.0
+        },
+        "mean_inner_accuracy": 0.8046467520477834,
+        "fold_accuracies": [
+          0.6473779385171791,
+          0.810126582278481,
+          0.959915611814346,
+          0.7767695099818511,
+          0.8290441176470589
+        ]
+      }
+    ],
+    "standalone_xgb_best_params": {
+      "n_estimators": 300,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 15,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 1.0,
+      "reg_lambda": 10.0
+    }
+  },
+  {
+    "outer_fold": 17,
+    "held_out_subject": "Q",
+    "n_train_windows": 2596,
+    "n_test_windows": 158,
+    "candidate_features": [
+      "temp_mean",
+      "eda_mean",
+      "hr_rms",
+      "eda_rms",
+      "acc_mean",
+      "temp_range",
+      "acc_energy",
+      "hr_max",
+      "eda_scr_ratio",
+      "eda_peak_count",
+      "hr_range",
+      "hr_min",
+      "eda_skew",
+      "eda_peak_amp",
+      "eda_std"
+    ],
+    "ann_best_params": {
+      "clf__activation": "relu",
+      "clf__alpha": 0.0001,
+      "clf__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "ann_oof_fold_tuning": [
+      {
+        "held_out_subject": "A",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "B",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "C",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "D",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "E",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "F",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "G",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "H",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "I",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "J",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "K",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "L",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "M",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "N",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "O",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "P",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "R",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "S",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      }
+    ],
+    "hybrid_xgb_best_params": {
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 5.0
+    },
+    "hybrid_xgb_search": [
+      {
+        "candidate_index": 0,
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 10,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.8001212708543639,
+        "fold_accuracies": [
+          0.6455696202531646,
+          0.8059071729957806,
+          0.9050632911392406,
+          0.8039927404718693,
+          0.8400735294117647
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 3,
+          "learning_rate": 0.05,
+          "min_child_weight": 10,
+          "subsample": 0.6,
+          "colsample_bytree": 1.0,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.772604183820143,
+        "fold_accuracies": [
+          0.6256781193490054,
+          0.7721518987341772,
+          0.8248945147679325,
+          0.8112522686025408,
+          0.8290441176470589
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 15,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 1.0,
+          "reg_lambda": 10.0
+        },
+        "mean_inner_accuracy": 0.7922018836825548,
+        "fold_accuracies": [
+          0.6184448462929476,
+          0.7953586497890295,
+          0.890295358649789,
+          0.8058076225045372,
+          0.8511029411764706
+        ]
+      }
+    ],
+    "standalone_xgb_best_params": {
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 5.0
+    }
+  },
+  {
+    "outer_fold": 18,
+    "held_out_subject": "R",
+    "n_train_windows": 2596,
+    "n_test_windows": 158,
+    "candidate_features": [
+      "temp_mean",
+      "eda_mean",
+      "hr_rms",
+      "eda_rms",
+      "acc_mean",
+      "temp_range",
+      "acc_energy",
+      "hr_max",
+      "eda_scr_ratio",
+      "eda_peak_count",
+      "hr_range",
+      "hr_min",
+      "eda_skew",
+      "eda_peak_amp",
+      "eda_std"
+    ],
+    "ann_best_params": {
+      "clf__activation": "relu",
+      "clf__alpha": 0.1,
+      "clf__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "ann_oof_fold_tuning": [
+      {
+        "held_out_subject": "A",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "B",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "C",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "D",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "E",
+        "best_params": {
+          "clf__activation": "tanh",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "F",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "G",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "H",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "I",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "J",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "K",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "L",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "M",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "N",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "O",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "P",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "Q",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "S",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      }
+    ],
+    "hybrid_xgb_best_params": {
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 5.0
+    },
+    "hybrid_xgb_search": [
+      {
+        "candidate_index": 0,
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 10,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.8214208855450563,
+        "fold_accuracies": [
+          0.6546112115732369,
+          0.8459915611814346,
+          0.9388185654008439,
+          0.8257713248638838,
+          0.8419117647058824
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 3,
+          "learning_rate": 0.05,
+          "min_child_weight": 10,
+          "subsample": 0.6,
+          "colsample_bytree": 1.0,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.7934558788136542,
+        "fold_accuracies": [
+          0.6383363471971067,
+          0.820675105485232,
+          0.8481012658227848,
+          0.838475499092559,
+          0.8216911764705882
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 15,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 1.0,
+          "reg_lambda": 10.0
+        },
+        "mean_inner_accuracy": 0.8093997289581825,
+        "fold_accuracies": [
+          0.6256781193490054,
+          0.8396624472573839,
+          0.9177215189873418,
+          0.8312159709618875,
+          0.8327205882352942
+        ]
+      }
+    ],
+    "standalone_xgb_best_params": {
+      "n_estimators": 300,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 15,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 1.0,
+      "reg_lambda": 10.0
+    }
+  },
+  {
+    "outer_fold": 19,
+    "held_out_subject": "S",
+    "n_train_windows": 2596,
+    "n_test_windows": 158,
+    "candidate_features": [
+      "temp_mean",
+      "eda_mean",
+      "hr_rms",
+      "eda_rms",
+      "acc_mean",
+      "temp_range",
+      "acc_energy",
+      "hr_max",
+      "eda_scr_ratio",
+      "eda_peak_count",
+      "hr_range",
+      "hr_min",
+      "eda_skew",
+      "eda_peak_amp",
+      "eda_std"
+    ],
+    "ann_best_params": {
+      "clf__activation": "relu",
+      "clf__alpha": 0.0001,
+      "clf__hidden_layer_sizes": [
+        16
+      ]
+    },
+    "ann_oof_fold_tuning": [
+      {
+        "held_out_subject": "A",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "B",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "C",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "D",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "E",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "F",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "G",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "H",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.0001,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "I",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "J",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.1,
+          "clf__hidden_layer_sizes": [
+            16,
+            8
+          ]
+        }
+      },
+      {
+        "held_out_subject": "K",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "L",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "M",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "N",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "O",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "P",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 1.0,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "Q",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      },
+      {
+        "held_out_subject": "R",
+        "best_params": {
+          "clf__activation": "relu",
+          "clf__alpha": 0.01,
+          "clf__hidden_layer_sizes": [
+            16
+          ]
+        }
+      }
+    ],
+    "hybrid_xgb_best_params": {
+      "n_estimators": 200,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 5.0
+    },
+    "hybrid_xgb_search": [
+      {
+        "candidate_index": 0,
+        "params": {
+          "n_estimators": 200,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 10,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.828081454905011,
+        "fold_accuracies": [
+          0.6871609403254972,
+          0.8481012658227848,
+          0.9409282700421941,
+          0.809437386569873,
+          0.8547794117647058
+        ]
+      },
+      {
+        "candidate_index": 1,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 3,
+          "learning_rate": 0.05,
+          "min_child_weight": 10,
+          "subsample": 0.6,
+          "colsample_bytree": 1.0,
+          "reg_alpha": 0.5,
+          "reg_lambda": 5.0
+        },
+        "mean_inner_accuracy": 0.7928234782047167,
+        "fold_accuracies": [
+          0.6292947558770343,
+          0.8438818565400844,
+          0.8270042194092827,
+          0.8312159709618875,
+          0.8327205882352942
+        ]
+      },
+      {
+        "candidate_index": 2,
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 2,
+          "learning_rate": 0.03,
+          "min_child_weight": 15,
+          "subsample": 0.7,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 1.0,
+          "reg_lambda": 10.0
+        },
+        "mean_inner_accuracy": 0.8172121303206665,
+        "fold_accuracies": [
+          0.6528028933092225,
+          0.8417721518987342,
+          0.9219409282700421,
+          0.8239564428312159,
+          0.8455882352941176
+        ]
+      }
+    ],
+    "standalone_xgb_best_params": {
+      "n_estimators": 300,
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "min_child_weight": 15,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 1.0,
+      "reg_lambda": 10.0
+    }
+  }
+]
