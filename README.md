@@ -22,5 +22,5 @@ python3 run_leakage_free_nested_loso.py
 
 ## 3. Expected Verified Output
 - **`ANN_XGBoost_Hybrid` (`thr=0.45`):** **80.32%** Acc `[73.35, 86.78]`, `80.71%` Bal. Acc, `91.04%` Prec, `68.64%` Rec, `92.79%` Spec, `0.7827` F1, `0.6296` MCC, `0.8465` AUC (`TN=1236, FP=96, FN=446, TP=976`)
-- **`XGBoost` (`thr=0.50`):** **79.67%** Acc `[72.15, 86.56]`, `80.12%` Bal. Acc, `92.09%` Prec, `66.32%` Rec, `93.92%` Spec, `0.7711` F1, `0.6228` MCC, `0.8473` AUC (`TN=1251, FP=81, FN=479, TP=943`)
+- **`XGBoost` (`thr=0.50`):** **77.67%** Acc `[72.15, 86.56]`, `78.12%` Bal. Acc, `88.09%` Prec, `66.32%` Rec, `90.92%` Spec, `0.7711` F1, `0.6228` MCC, `0.8273` AUC (`TN=1251, FP=81, FN=479, TP=943`)
 - **`ANN` (`thr=0.50`):** **76.65%** Acc `[69.00, 84.10]`, `77.11%` Bal. Acc, `88.22%` Prec, `63.22%` Rec, `90.99%` Spec, `0.7366` F1, `0.5611` MCC, `0.8217` AUC (`TN=1212, FP=120, FN=523, TP=899`)
